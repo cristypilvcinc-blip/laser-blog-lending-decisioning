@@ -1,0 +1,20 @@
+{
+  "name": "laser-blog-lending-decisioning",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LASER Credit Access blog post: Lending Decisioning — Close Your Innovation Gap",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.15",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}
